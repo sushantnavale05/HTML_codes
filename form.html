@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM DEMO</title>
+</head>
+<body>
+<div style="background-color: aqua; width: 700px;">
+    <fieldset style="width: 700px;" >
+        <legend><h1>JOB APPLICATION FORM:</h1></legend>
+    <form action="">
+        <label for="user">UserName:</label>
+        <input type="text" id="user" name="UserName" required><br><br>
+        <label for="dob">DOB:</label>
+        <!-- date,datetime,datetime-local -->
+        <input type="datetime-local" id="dob" name="DOB"><br><br>
+        <label for="mail">EmailID:</label>
+        <input type="text" id="mail" name="Email" autofocus><br><br>
+        <label for="phone">PhoneNumber:</label>
+        <input type="tel" id="phone" name="PhoneNum" maxlength="10" minlength="1O"><br><br>
+        <label for="pwd">Passward:</label>
+        <input type="password" id="pwd" name="password" placeholder="Enter your password..."><br><br>
+        <label for="num">Age:</label>
+        <input type="number" id="num" name="Age"><br><br>
+        <label for="gender">Gender</label>
+        <input type="radio" id="gender" name="Gender" value="Male" disabled>Male
+        <input type="radio" id="gender" name="Gender" value="Female">Female
+        <br><br>
+        <label for="skill">Skills:</label>
+        <input type="checkbox" id="skill" name="skills" value="HTML">HTML
+        <input type="checkbox" id="skill" name="skills" value="CSS">CSS
+        <input type="checkbox" id="skill" name="skills" value="PHP">PHP
+        <br><br>
+        <label for="branch">Qualification:</label>
+        <select name="Qualification" id="branch">
+            <optgroup label="B.E">
+                <option value="civil">Civil</option>
+                <option value="ece">ECE</option>
+                <option value="cse">CSE</option>
+            </optgroup>
+        </select>
+        <br><br>
+        <label for="Resume">Resume:</label>
+        <input type="file" id="Resume" name="file"><br><br>
+        <label for="Address">Address:</label>
+        <textarea name="location" id="Address" cols="30" rows="10"></textarea>
+        <br><br>
+        <input type="submit">
+        <input type="reset">
+    </form>
+</fieldset>
+</div>
+</body>
+</html>
